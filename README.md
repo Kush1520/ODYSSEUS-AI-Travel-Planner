@@ -1,4 +1,4 @@
-# NexTrip
+# ODYSSEUS
 
 **Website:** [https://nex-trip-ai-travel-planner.vercel.app](https://nex-trip-ai-travel-planner.vercel.app)
 
